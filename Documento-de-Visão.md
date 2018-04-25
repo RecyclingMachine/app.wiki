@@ -22,21 +22,19 @@
 
 [3. Partes Envolvidas](#3-partes-envolvidas)
 
- >[3.1 Demografia dos Mercados](#31-demografia-dos-mercados)
+ >[3.1	Resumo dos Envolvidos](#31-resumo-dos-envolvidos)
 
- >[3.2	Resumo dos Envolvidos](#32-resumo-dos-envolvidos)
+ >[3.2	Resumo dos Usuários](#32-resumo-dos-usuários)
 
- >[3.3	Resumo dos Usuários](#33-resumo-dos-usuários)
+ >[3.3 Ambiente do Usuário](#33-ambiente-do-usuário)
 
- >[3.4 Ambiente do Usuário](#34-ambiente-do-usuário)
+>[3.4 Perfis dos envolvidos](#34-perfis-dos-envolvidos)
 
->[3.5 Perfis dos envolvidos](#35-perfis-dos-envolvidos)
+ >[3.5 Perfis dos Usuários](#35-perfis-dos-usuários)
 
- >[3.6 Perfis dos Usuários](#36-perfis-dos-usuários)
+ >[3.6	Principais Necessidades dos Usuários ou dos Envolvidos](#36-principais-necessidades-dos-usuários-ou-dos-envolvidos)
 
- >[3.7	Principais Necessidades dos Usuários ou dos Envolvidos](#37-principais-necessidades-dos-usuários-ou-dos-envolvidos)
-
- >[3.8	Alternativas e Concorrência](#38-alternativas-e-concorrência)
+ >[3.7	Alternativas e Concorrência](#37-alternativas-e-concorrência)
 
 [4. Descrição da Solução](#4-descrição-da-solução)
 
@@ -80,13 +78,13 @@
 
 ## 1.2 Escopo
 
-<p align="justify"> &emsp;&emsp;O App - Máquina de Reciclagem: aplicativo de gerenciamento de contas de usuários e suas bonificações. É um projeto desenvolvido por alunos (<strong>Elmar Roberto, Gabriel de Souza e Henrique Dutra</strong>) de Engenharia de <i>Software?</i>, Faculdade UnB Gama (FGA) da Universidade de Brasília (UnB).</p>
+<p align="justify"> &emsp;&emsp;O App - Máquina de Reciclagem: aplicativo de gerenciamento de contas de usuários e suas bonificações. É um projeto desenvolvido por alunos (<strong>Elmar Roberto, Gabriel de Souza e Henrique Dutra</strong>) de Engenharia de <i>Software</i>, Faculdade UnB Gama (FGA) da Universidade de Brasília (UnB).</p>
 
 <p align="justify"> &emsp;&emsp;Esta plataforma vem para auxiliar no uso da Máquina Automática de Reciclagem, suprindo a necessidade de automatização da gerência de dados dos usuários. Os dados gerenciados são as bonificações vindas dos depósitos de garrafas, onde cada garrafa fornece uma quantia específica de crédito para descontos em estabelecimentos. É um trabalho baseado em projetos parecidos onde segue as mesmas propostas gerais, interligar tecnologicamente e financeiramente as pessoas que depositam garrafas com a máquina e seus dados gerados.</p>
 
 <p align="justify"> &emsp;&emsp;A máquina será usada para armazenar as garrafas reciclavéis, sendo esta estabelecida em qualquer estabelecimento que tenha suporte para integração com o app. A descrição detalhada da máquina esta no repositório de relatórios.
 
-<p align="justify"> &emsp;&emsp;O app, de forma geral, funcionará da seguinte maneira: iniciada a utilização da máquina, a mesma deverá ler um QrCode gerado pelo App, onde este servirá como reconhecimento do usuário ali presente. Após tal reconhecimento, o usuário deverá inserir as garrafas e o sistema da máquina deverá validar e contabilizar cada uma. Terminada a inserção, o app deverá ser atualizado automaticamente com os frutos das ações descritas e fornecer ao usuário os descontos acessíveis nos produtos do estabelecimento em que a máquina esta instalada.</p>
+<p align="justify"> &emsp;&emsp;O app, de forma geral, funcionará da seguinte maneira: iniciada a utilização da máquina, a mesma deverá ler um QR Code gerado pelo App, onde este servirá como reconhecimento do usuário ali presente. Após tal reconhecimento, o usuário deverá inserir as garrafas e o sistema da máquina deverá validar e contabilizar cada uma. Terminada a inserção, o app deverá ser atualizado automaticamente com os frutos das ações descritas e fornecer ao usuário os créditos que servirão futuramente para descontos nos produtos do estabelecimento em que a máquina está instalada.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
@@ -110,7 +108,7 @@
 # 2. Posicionamento
 ## 2.1 Oportunidade de Negócio
 
-<p align="justify"> &emsp;&emsp;Pelo mundo já foram criadas algumas máquinas com a finalidade de auxílio na reciclagem, mas as formas de ganho ao usuário são diversificadas, algumas dão a oportunidade apenas de compartilhamento de seus feitos em redes sociais, outras trocam os pets por rações,  tem as que dão dinheiro e algumas fornecem descontos em estabelecimentos, sendo este projeto do último tipo citado.</p>
+<p align="justify"> &emsp;&emsp;Pelo mundo já foram criadas algumas máquinas com a finalidade de auxílio na reciclagem, mas as formas de ganho ao usuário são diversificadas, algumas dão a oportunidade apenas de compartilhamento de seus feitos em redes sociais, outras trocam as garrafas pets por rações para animais de estimação,  tem as que dão dinheiro e algumas fornecem descontos em estabelecimentos, sendo este projeto do último tipo citado.</p>
 
 <p align="justify"> &emsp;&emsp;Sendo assim, o aplicativo oferecerá um serviço de facilitador no controle de bonificações ao usuário onde tal bonificação poderá ser um tipo de atrativo e <i>marketing</i> ao estabelecimento.</p>  
 
@@ -177,10 +175,7 @@
 
 <p align="justify"> &emsp;&emsp;Já os usuários que irão interagir comercialmente, serão os clientes dos estabelecimentos e os próprios estabelecimentos.</p>
 
-## 3.1 Demografia dos Mercados
-<p align="justify"> &emsp;&emsp;Este é um produto que tem como objetivo prioritário o incetivo à nobre causa da reciclagem.
-
-## 3.2 Resumo dos Envolvidos
+## 3.1 Resumo dos Envolvidos
 
 | Nome 	| Descrição 	| Responsabilidades 	|
 |-------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
@@ -189,20 +184,20 @@
 | Cliente 	| Professores da disciplina. 	| Esclarecer as aplicações do <i>software</i>.  	|
 | Patrocinador 	| Professores da Universidade de Brasília, no campus Faculdade Gama (FGA - UnB), da disciplinas Projeto Integrador II. 	| Orientar as equipe de desenvolvimento e gestão em eventuais dúvidas. 	|
 
-## 3.3 Resumo dos Usuários
+## 3.2 Resumo dos Usuários
 
 | 	Nome	|                            	Descrição                           	|                                                 	Responsabilidades                                                	|
 |:-----------:|:----------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------:|
 | Clientes do estabelecimento |  Clientes que buscam descontos no estalecimento. | Ter acesso a conta individual e visualização e controle de créditos já adquiridos. |
 |  Estabelecimento  | Empresa que adquirir a máquina.| Definir os descontos por cada garrafa e disponibilizar os produtos acessíveis a tal ação.|                      
 
-## 3.4 Principais Necessidades dos Usuários e dos Envolvidos
+## 3.3 Principais Necessidades dos Usuários e dos Envolvidos
 
-<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android</i> ou <i>IOS</i> durante o período da matéria ministrada ou enquanto necessitarem das informações contidas no <i>software</i>.</p>
+<p align="justify"> &emsp;&emsp;Os usuários utilizarão a aplicação em seu celular com o sistema operacional <i>Android</i> ou <i>IOS</i>.</p>
 
-## 3.5 Perfis dos Envolvidos
+## 3.4 Perfis dos Envolvidos
 
-### 3.5.1 Equipe de Gestão
+### 3.4.1 Equipe de Gestão
 
 <table class="tg">
   <tr>
@@ -235,7 +230,7 @@
   </tr>
 </table>
 
-### 3.5.2 Equipe de Desenvolvimento
+### 3.4.2 Equipe de Desenvolvimento
 
 <table class="tg">
   <tr>
@@ -268,7 +263,7 @@
   </tr>
 </table>
 
-### 3.5.3. Cliente 
+### 3.4.3. Cliente 
 
 <table class="tg">
   <tr>
@@ -301,7 +296,7 @@
   </tr>
 </table>                                                                   	
 
-### 3.5.4.  Orientadores
+### 3.4.4.  Orientadores
 
 <table class="tg">
   <tr>
@@ -334,9 +329,9 @@
   </tr>
 </table>
 
-### 3.6 Perfis dos Usuários
+### 3.5 Perfis dos Usuários
 
-### 3.6.1 Estabelecimentos
+### 3.5.1 Estabelecimentos
 
 <table class="tg">
   <tr>
@@ -349,7 +344,7 @@
   </tr>
   <tr>
     <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Mantenedores de conteúdo do app.</td>
+    <td class="tg-031e">Gestores sobre os descontos oferecidos pelos pontos no app.</td>
   </tr>
   <tr>
     <td class="tg-s6z2">Responsabilidades</td>
@@ -369,7 +364,7 @@
   </tr>
 </table>
 
-### 3.6.2 Clientes
+### 3.5.2 Clientes
 
 <table class="tg">
   <tr>
@@ -402,23 +397,23 @@
   </tr>
 </table>
 
-## 3.7 Principais Necessidades dos Usuários ou dos Envolvidos
+## 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade                                  	| Prioridade 	| Preocupação                                                                                                              	| Solução Proposta                                                                                    	| Solução Atual                          	|
 |----------------------------------------------	|------------	|--------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------	|----------------------------------------	|
-| Automatizar o controle de créditos. 	| Alta       	| Inacessibilidade ao aplicativo pela pessoa não possuir um <i>smartphone</i>. 	| O usuário conseguir visualizar seus créditos na própria máquina. 	| --           	|
+| Automatizar o controle de créditos. 	| Alta       	| -	| - 	| --           	|
 
 
-## 3.8 Alternativas e Concorrências
-### 3.8.1 <i>Recicletool</i>
+## 3.7 Alternativas e Concorrências
+### 3.7.1 <i>Recicletool</i>
 
 <p align="justify"> &emsp;&emsp;Máquina desenvolvida para captação de resíduos sólidos, a ferramenta busca ajudar não apenas na reutilização dos materiais recicláveis, mas também às pessoas que vivem disto, como catadores e cooperativas, gerando renda para o usuário. Basta que o usuário se cadastre, através do número do seu celular, na própria máquina. Em seguida, ele deve depositar os resíduos sólidos, como garrafas PET ou latinhas de refrigerante. A máquina automaticamente vai somando o valor gerado pelo usuário</p>
 
-### 3.8.2 <i>Pugedon</i>
+### 3.7.2 <i>Pugedon</i>
 
 <p align="justify"> &emsp;&emsp;Máquina automática que estimula a reciclagem e ao mesmo tempo ajuda a alimentar os cães e gatos de Istambul. Para cada garrafa ou lata inserida no equipamento, a máquina libera uma porção de ração.</p>
 
-### 3.8.3 Retorna Machine
+### 3.7.3 Retorna Machine
 <p align="justify"> &emsp;&emsp;Máquina de reciclagem que gera desconto no supermercado. Quem deposita as embalagens vazias ganha incentivos como desconto na conta de luz e créditos no sistema de transporte público da cidade, dentre outros serviços. Além disso, se a embalagem for de desodorante, a recompensa é um cupom de 30% de desconto para a compra de novos produtos de marcas específicas.
 
 # 4. Descrição da Solução
