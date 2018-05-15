@@ -12,4 +12,4 @@
 
 ## Overview
 
-For use of the recycling machine it is necessary to use the app that will do the score management of each user. Here in this wiki are defined all the architecture, business rules, diagrams and installation guides.
+Para o uso da máquina automática de reciclagem é necessário o uso do aplicativo que irá realizar o controle automático das bonificações do usuário. Aqui nesta wiki estão definidos todas as características de arquitetura, regras de negócio, diagramas e guias de instalação.
