@@ -12,4 +12,4 @@
 
 ## Overview
 
-Para o uso da máquina automática de reciclagem é necessário o uso do aplicativo que irá realizar o controle automático das bonificações do usuário. Aqui nesta wiki estão definidos todas as características de arquitetura, regras de negócio, diagramas e guias de instalação.
+<p align="justify"> &emsp;&emsp;Para o uso da máquina automática de reciclagem é necessário o uso do aplicativo que irá realizar o controle automático das bonificações do usuário. Aqui nesta wiki estão definidos todas as características de arquitetura, regras de negócio, diagramas e guias de instalação.</p>
