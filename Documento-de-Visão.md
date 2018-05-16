@@ -82,7 +82,7 @@
 
 <p align="justify"> &emsp;&emsp;Esta plataforma vem para auxiliar no uso da Máquina Automática de Reciclagem, suprindo a necessidade de automatização da gerência de dados dos usuários. Os dados gerenciados são as bonificações vindas dos depósitos de garrafas, onde cada garrafa fornece uma quantia específica de crédito para descontos em estabelecimentos. É um trabalho baseado em projetos parecidos onde segue as mesmas propostas gerais, interligar tecnologicamente e financeiramente as pessoas que depositam garrafas com a máquina e seus dados gerados.</p>
 
-<p align="justify"> &emsp;&emsp;A máquina será usada para armazenar as garrafas reciclavéis, sendo esta estabelecida em qualquer estabelecimento que tenha suporte para integração com o app. A descrição detalhada da máquina esta no repositório de relatórios.
+<p align="justify"> &emsp;&emsp;A máquina será usada para armazenar as garrafas recicláveis, sendo esta estabelecida em qualquer estabelecimento que tenha suporte para integração com o app. A descrição detalhada da máquina esta nos tópicos das outras engenharias.
 
 <p align="justify"> &emsp;&emsp;O app, de forma geral, funcionará da seguinte maneira: iniciada a utilização da máquina, a mesma deverá ler um QR Code gerado pelo App, onde este servirá como reconhecimento do usuário ali presente. Após tal reconhecimento, o usuário deverá inserir as garrafas e o sistema da máquina deverá validar e contabilizar cada uma. Terminada a inserção, o app deverá ser atualizado automaticamente com os frutos das ações descritas e fornecer ao usuário os créditos que servirão futuramente para descontos nos produtos do estabelecimento em que a máquina está instalada.</p>
 
@@ -188,8 +188,7 @@
 
 | 	Nome	|                            	Descrição                           	|                                                 	Responsabilidades                                                	|
 |:-----------:|:----------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------:|
-| Clientes do estabelecimento |  Clientes que buscam descontos no estalecimento. | Ter acesso a conta individual e visualização e controle de créditos já adquiridos. |
-|  Estabelecimento  | Empresa que adquirir a máquina.| Definir os descontos por cada garrafa e disponibilizar os produtos acessíveis a tal ação.|                      
+| Clientes do estabelecimento |  Clientes que buscam descontos no estalecimento. | Ter acesso a conta individual e visualização e controle de créditos já adquiridos. |      
 
 ## 3.3 Principais Necessidades dos Usuários e dos Envolvidos
 
@@ -331,40 +330,7 @@
 
 ### 3.5 Perfis dos Usuários
 
-### 3.5.1 Estabelecimentos
-
-<table class="tg">
-  <tr>
-    <td class="tg-s6z2">Representantes</td>
-    <td class="tg-031e">Empresas.</td>
-  </tr>
-  <tr>
-    <td class="tg-s6z2">Descrição</td>
-    <td class="tg-031e">Empresas que instalaram a máquina e desejam fornecer os descontos.</td>
-  </tr>
-  <tr>
-    <td class="tg-s6z2">Tipo</td>
-    <td class="tg-031e">Gestores sobre os descontos oferecidos pelos pontos no app.</td>
-  </tr>
-  <tr>
-    <td class="tg-s6z2">Responsabilidades</td>
-    <td class="tg-031e">Controlar e disponibilizar dados sobre os descontos e características de créditos aos seus clientes.</td>
-  </tr>
-  <tr>
-    <td class="tg-s6z2">Critérios de Sucesso</td>
-    <td class="tg-031e">Manter atualizado os contéudos referentes a descontos.</td>
-  </tr>
-  <tr>
-    <td class="tg-s6z2">Envolvimento</td>
-    <td class="tg-031e">Alto.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">Problemas/Comentários</td>
-    <td class="tg-yw4l">Não haver um time preparado para tais atualizações.</td>
-  </tr>
-</table>
-
-### 3.5.2 Clientes
+### 3.5.1 Clientes
 
 <table class="tg">
   <tr>
@@ -427,8 +393,7 @@
 | Benefício para o Cliente                	| Recursos de suporte                                                                                                                   	|
 |---------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | Gerenciamento automático de créditos | O aplicativo, através das respostas de inserção de garrafas da máquina, mantém os créditos indiduais de cada cliente. |
-| Monitora possíveis descontos	| Avisa ao usuário sobre descontos ao alcance. |
-| Monitora a constribuição dos usuários	| Mantém visível o quanto um cliente está ajudando o meio ambiente. |
+| Monitora a constribuição dos usuários	| Mantém visível o quanto um cliente está ajudando na reciclagem. |
 
 # 5. Recursos do Produto
 
@@ -436,16 +401,16 @@ A aplicação do App - Máquina de Reciclagem oferece as seguintes funcionalidad
 
 * Manter Perfil de Usuário.
 * Gerênciar créditos dos usuários;
-* Mostrar opções de desconto;
+* Viabilizar visualização de histórico de depósitos;
 
 # 6. Requisitos Funcionais
 
 | ID   | Descrição                     	| Prioridade |
 |------|-----------------------------------|------------|
-| RF01 | Cadastrar usuário             	| Alta   	| 
-| RF02 | Realizar login                	| Alta   	|
-| RF03 | Editar perfil                	| Média   	|
-| RF04 | Gerênciar créditos                	| Alta   	|
+| RF01 | Visualizar Pontuação             	| Alta   	| 
+| RF02 | Visualizar Garrafa validada                	| Média   	|
+| RF03 | Visualizar histórico de operações                	| Média   	|
+| RF04 | Editar perfil                	| Alta   	|
 
 
 # 7. Restrições
@@ -455,7 +420,7 @@ A aplicação do App - Máquina de Reciclagem oferece as seguintes funcionalidad
 
 ## 8.1 Requisitos de Implementação
 
-<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> e <i>IOS</i> com a linguagem JavaScript e o Framework VueJS, será utilizado o modelo arquitetural de Componentes, empregando o modelo de desenvolvimento baseado em componentes com o amparo do Framework Quasar. O Rethink será o Banco de Dados.</p>
+<p align="justify"> &emsp;&emsp;Para a implementação do projeto em plataforma <i>Android</i> e <i>IOS</i> com a linguagem JavaScript e o Framework VueJS, será utilizado o modelo arquitetural de Componentes com base no MVVM, empregando o modelo de desenvolvimento baseado em componentes com o amparo do Framework Quasar. O Rethink será o Banco de Dados.</p>
 
 ## 8.2 Requisitos de Sistema 
 
